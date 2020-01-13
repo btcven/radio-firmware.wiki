@@ -1,5 +1,3 @@
-# AODV Routing Protocol.
-
 We currently are on way of developing a AODV protocol for the Locha Mesh network.
 
 ## Before starting.
